@@ -11,16 +11,20 @@
  * @return {number[]}
  */
 var inorderTraversal = function(root) {
-        let result = [];
+        const result = [];
+    const stack = [];
+    let curr = root;
 
-    function dfs(node) {
-        if (!node) return null;
-
-        dfs(node.left);        // Left
-        result.push(node.val); // Node
-        dfs(node.right);       // Right
+    while (curr || stack.length) {
+        while (curr) {
+            stack.push(curr);
+            curr = curr.left;
+        }
+        curr = stack.pop();
+        result.push(curr.val);
+        curr = curr.right;
     }
 
-    dfs(root);
     return result;
+    
 };

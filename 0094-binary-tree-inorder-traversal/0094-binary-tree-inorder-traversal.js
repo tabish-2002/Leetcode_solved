@@ -11,12 +11,12 @@
  * @return {number[]}
  */
 var inorderTraversal = function(root) {
-        const result = [];
+    const result = [];
     const stack = [];
     let curr = root;
 
-    while (curr || stack.length) {
-        while (curr) {
+    while (curr || stack.length){
+        while(curr){
             stack.push(curr);
             curr = curr.left;
         }
@@ -24,7 +24,5 @@ var inorderTraversal = function(root) {
         result.push(curr.val);
         curr = curr.right;
     }
-
     return result;
-    
 };

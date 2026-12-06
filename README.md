@@ -75,6 +75,7 @@ Watch me change my life and get a job
 | [0066-plus-one](https://github.com/tabish-2002/Leetcode_solved/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/tabish-2002/Leetcode_solved/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/tabish-2002/Leetcode_solved/tree/master/0088-merge-sorted-array) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/tabish-2002/Leetcode_solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/tabish-2002/Leetcode_solved/tree/master/0128-longest-consecutive-sequence) |
@@ -133,6 +134,7 @@ Watch me change my life and get a job
 | [0003-longest-substring-without-repeating-characters](https://github.com/tabish-2002/Leetcode_solved/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/tabish-2002/Leetcode_solved/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/tabish-2002/Leetcode_solved/tree/master/0049-group-anagrams) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/tabish-2002/Leetcode_solved/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/tabish-2002/Leetcode_solved/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/tabish-2002/Leetcode_solved/tree/master/0169-majority-element) |
@@ -162,6 +164,7 @@ Watch me change my life and get a job
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/tabish-2002/Leetcode_solved/tree/master/0053-maximum-subarray) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/tabish-2002/Leetcode_solved/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/tabish-2002/Leetcode_solved/tree/master/0347-top-k-frequent-elements) |
@@ -173,6 +176,7 @@ Watch me change my life and get a job
 | [0094-binary-tree-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/tabish-2002/Leetcode_solved/tree/master/0112-path-sum) |
@@ -197,6 +201,7 @@ Watch me change my life and get a job
 | [0094-binary-tree-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/tabish-2002/Leetcode_solved/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/tabish-2002/Leetcode_solved/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/tabish-2002/Leetcode_solved/tree/master/0112-path-sum) |
